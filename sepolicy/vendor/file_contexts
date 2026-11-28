@@ -32,7 +32,15 @@
 /mnt/vendor/dsp/fastrpc_shell_3                                         u:object_r:public_adsprpcd_file:s0
 
 # IR
+/dev/lirc[0-9]*                                                         u:object_r:lirc_device:s0
 /dev/spidev[0-9]\.1                                                     u:object_r:lirc_device:s0
+/vendor/bin/hw/android\.hardware\.ir-service\.xiaomi                    u:object_r:hal_ir_default_exec:s0
+
+# Lights
+/vendor/bin/hw/android\.hardware\.lights-service\.ginkgo                u:object_r:hal_light_default_exec:s0
+
+# Fingerprint (fallback)
+/vendor/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service\.ginkgo  u:object_r:hal_fingerprint_default_exec:s0
 
 # Sensors HAL
 /vendor/bin/hw/android\.hardware\.sensors-service\.xiaomi-multihal      u:object_r:hal_sensors_default_exec:s0
