@@ -1,13 +1,17 @@
+//
+// SPDX-FileCopyrightText: Paranoid Android
+// SPDX-License-Identifier: Apache-2.0
+//
+
 cc_library_static {
-    name: "libperfmgr-ext-xiaomi",
-    defaults: [
-        "android.hardware.power-ndk_shared",
-    ],
+    name: "libpowerfeature_ext_xiaomi",
     vendor: true,
     srcs: [
-        "power-mode.cpp",
+        "PowerFeatureExt.cpp",
     ],
     shared_libs: [
         "libbase",
+        "liblog",
+        "vendor.aospa.power-V1-ndk",
     ],
 }
